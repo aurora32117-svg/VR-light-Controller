@@ -18,7 +18,7 @@ https://github.com/user-attachments/assets/3d788e98-e73f-40df-9eb8-0e1f3f12c584
 | 选中灯具 | 切换 Light.enabled；若已配置灯罩渲染器，通过 MaterialPropertyBlock 同步自发光颜色。 | [ToggleLight.cs](https://github.com/aurora32117-svg/VR-light-Controller/blob/main/Assets/Scripts/ToggleLight.cs) |
 | 选中门 | 翻转开门状态并更新 Animator 的 IsOpen 参数，可显示开关提示。 | [DoorToggle.cs](https://github.com/aurora32117-svg/VR-light-Controller/blob/main/Assets/Scripts/DoorToggle.cs) |
 | 指向物体 | 按可配置倍数放大，离开后恢复原始尺寸。 | [GrabHoverScale.cs](https://github.com/aurora32117-svg/VR-light-Controller/blob/main/Assets/Scripts/GrabHoverScale.cs) |
-| 连续触发提示 | 新提示会取消上一次计时，避免旧计时器提前清除当前文字。 | [UIManager.cs](
+连续触发提示 | 新提示会取消上一次计时，避免旧计时器提前清除当前文字。 | [UIManager.cs](https://github.com/aurora32117-svg/VR-light-Controller/blob/main/Assets/Scripts/UIManager.cs)
 ## 开发环境与运行
 
 Unity 2022.3.62f3 · C# · XR Interaction Toolkit 2.6.5 · OpenXR Plugin 1.14.3 · TextMeshPro 3.0.7。
